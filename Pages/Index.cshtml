@@ -1,0 +1,44 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenido a mi WEB</h1>
+    <h3 >Bienvenido a mi sitio web, @Model.visitante</h3>
+    <p>La fecha actual es, @Model.fecha</p>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+
+<div class=" card">
+    <h3 class="card-header">Visitantes:</h3>
+    <ul>
+        @foreach (var i in Model.visitantes)
+        {
+            <li>@i</li>    
+        }
+
+    </ul>
+
+</div>
+<center>
+<br />
+<div class="card text-white bg-primary mb-3" style="max-width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-header">Visitantes</h5>
+        <p class="card-text">150 personas han visto este sitio.</p>
+    </div>
+</div>
+<br />
+<div class="card text-dark bg-light mb-3" style="max-width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">Antigüedad del sitio</h5>
+        <p class="card-text">
+            Esta página web se creó hace @Model.DiasTrascurridos días.
+        </p>
+    </div>
+</div>
+</center>
